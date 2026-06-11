@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-11T21:41:53Z",
+  "_captured_run_id": "r_019eb8a1cb7c75c0bcabf2800c9d7b5b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote covid19 (20 rows, 5 columns).",
+    "NOTE: Wrote aa (20 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 6 variables",
+    "NOTE: FORMAT $fmt defined (3 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

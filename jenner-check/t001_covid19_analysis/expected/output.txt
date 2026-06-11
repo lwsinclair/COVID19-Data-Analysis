@@ -1,0 +1,71 @@
+
+  Obs                                    RACE        ETHNICITY       DATE     SEX      AGE_GROUP  DEATHCASES
+-----  --------------------------------------  ---------------  ---------  ------  -------------  ----------
+    1  Unknown                                 Hispanic/Latino  15JAN2021  Female  0 - 9 Years    No
+    2  Black                                    Non-Hispanic    16JAN2021  Male    20 - 29 Years  No
+    3  White                                    Non-Hispanic    17JAN2021  Female  50 - 59 Years  No
+    4  White                                    Non-Hispanic    18JAN2021  Male    70 - 79 Years  Yes
+    5  Asian                                    Non-Hispanic    19JAN2021  Female  40 - 49 Years  No
+    6  Unknown                                 Hispanic/Latino  20JAN2021  Male    60 - 69 Years  No
+    7  White                                    Non-Hispanic    21JAN2021  Female  80+ Years      Yes
+    8  Black                                    Non-Hispanic    22JAN2021  Male    10 - 19 Years  No
+    9  Multiple/Other                           Non-Hispanic    23JAN2021  Female  30 - 39 Years  No
+   10  American Indian/Alaska Native            Non-Hispanic    24JAN2021  Male    50 - 59 Years  No
+   11  White                                    Non-Hispanic    25JAN2021  Female  60 - 69 Years  Yes
+   12  Unknown                                 Hispanic/Latino  26JAN2021  Male    20 - 29 Years  No
+   13  Asian                                    Non-Hispanic    27JAN2021  Female  70 - 79 Years  Yes
+   14  White                                    Non-Hispanic    28JAN2021  Male    0 - 9 Years    No
+   15  Black                                    Non-Hispanic    29JAN2021  Female  40 - 49 Years  No
+   16  White                                    Non-Hispanic    30JAN2021  Male    80+ Years      Yes
+   17  Unknown                                 Hispanic/Latino  01FEB2021  Female  50 - 59 Years  No
+   18  White                                    Non-Hispanic    02FEB2021  Male    30 - 39 Years  No
+   19  Native Hawaiian/Other Pacific Islander   Non-Hispanic    03FEB2021  Female  20 - 29 Years  No
+   20  Black                                    Non-Hispanic    04FEB2021  Male    60 - 69 Years  No
+
+                                                  DeathCases Vs. Race                                                   
+
+                                                   The FREQ Procedure
+
+Table of race by deathcases
+
+race                                   |        No |       Yes |      Total
+---------------------------------------+-----------+-----------+-----------
+American Indian/Alaska Native          |         1 |         0 |          1
+---------------------------------------+-----------+-----------+-----------
+Asian                                  |         1 |         1 |          2
+---------------------------------------+-----------+-----------+-----------
+Black                                  |         4 |         0 |          4
+---------------------------------------+-----------+-----------+-----------
+Multiple/Other                         |         1 |         0 |          1
+---------------------------------------+-----------+-----------+-----------
+Native Hawaiian/Other Pacific Islander |         1 |         0 |          1
+---------------------------------------+-----------+-----------+-----------
+Unknown                                |         4 |         0 |          4
+---------------------------------------+-----------+-----------+-----------
+White                                  |         3 |         4 |          7
+---------------------------------------+-----------+-----------+-----------
+Total                                  |        15 |         5 |         20
+
+                                                Age Distribution Summary                                                
+
+                                                   The FREQ Procedure
+
+age_group        Frequency    Percent
+--------------------------------------
+0 - 9 Years              2     10.00
+10 - 19 Years            1      5.00
+20 - 29 Years            3     15.00
+30 - 39 Years            2     10.00
+40 - 49 Years            2     10.00
+50 - 59 Years            3     15.00
+60 - 69 Years            3     15.00
+70 - 79 Years            2     10.00
+80+ Years                2     10.00
+                                                    Sex Distribution                                                    
+
+                                                   The FREQ Procedure
+
+sex       Frequency    Percent
+-------------------------------
+Female           10     50.00
+Male             10     50.00

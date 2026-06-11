@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_covid19_analysis",
+  "source_file": "COVID19_DATA.sas",
+  "source_blob_sha": "63bc21df7344ac9a41daa73cea31751eb1fb2c53",
+  "source_commit": "3adc99864e0a630f700d1f876e5bc602fceec112",
+  "tier": "real_data",
+  "notes": "CDC COVID-19 analysis script; xlsx LIBNAME substituted with 20-row inline DATALINES matching the CDC column schema (cdc_report_dt/sex/age_group/race_ethnicity_combined/death_yn); PROC GCHART replaced with PROC FREQ for compatibility; DATA step race/ethnicity parsing logic preserved exactly as authored"
+}
